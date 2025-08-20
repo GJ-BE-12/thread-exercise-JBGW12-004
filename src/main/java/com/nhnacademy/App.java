@@ -67,6 +67,8 @@ public class App {
                     log.debug(e.getMessage());
                 }
             }
+
+
         });
         thread3.setName("Thread-3");
 
