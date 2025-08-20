@@ -56,7 +56,6 @@ public class App {
                 }
             }
         });
-        thread2.setName("Thread-2");
 
 
         thread1.start();
