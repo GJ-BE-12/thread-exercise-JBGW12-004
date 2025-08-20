@@ -38,7 +38,7 @@ public class App
         Thread threadD = new Thread(counterIncreaseHandler, "thread-D");
         Thread threadE = new Thread(counterIncreaseHandler, "thread-E");
 
-        //TODO#4 thrad의 우선순위를 지정할 수 있지만, 실질적인 관리는 운영체제에서 함으로, 동작하는 순서는 다를 수 있습니다.
+        //TODO#4 thread의 우선순위를 지정할 수 있지만, 실질적인 관리는 운영체제에서 함으로, 동작하는 순서는 다를 수 있습니다.
         threadA.setPriority(10);
         threadB.setPriority(1);
         threadC.setPriority(1);
@@ -51,6 +51,7 @@ public class App
         threadC.start();
         threadD.start();
         threadE.start();
+
 
         //TODO#6 main thread가 실행 후 10초 후 threadA, threadB 종료될 수 있도록 interrupt 발생 시킵니다.
         try {
